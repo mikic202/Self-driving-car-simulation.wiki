@@ -1,1 +1,0 @@
-This page will focus on the details of the microcontrollers (or microcomputers) in the heart of robot.
